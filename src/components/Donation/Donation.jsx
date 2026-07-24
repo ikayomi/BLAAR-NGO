@@ -48,7 +48,7 @@ function Reveal({ children, className = "", delay = 0 }) {
     </div>
   );
 }
-const DONATE_API = `${import.meta.env.VITE_API_URL}/donate`;
+const API_URL = `${import.meta.env.VITE_API_URL}/donate/create`;
 
 const Donation = () => {
   console.log("Donate is active");
