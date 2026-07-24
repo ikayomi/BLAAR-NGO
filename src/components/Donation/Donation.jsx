@@ -48,7 +48,7 @@ function Reveal({ children, className = "", delay = 0 }) {
     </div>
   );
 }
-const API_URL = "https://blaar-ngo-backend.onrender.com/api/donate/create";
+const DONATE_API = `${import.meta.env.VITE_API_URL}/donate`;
 
 const Donation = () => {
   console.log("Donate is active");

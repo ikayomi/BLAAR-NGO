@@ -36,7 +36,7 @@ function Reveal({ children, className = "", delay = 0 }) {
 }
 
 
-const API_URL = "https://blaar-ngo-backend.onrender.com/api/volunteers/register";
+const API_URL = `${import.meta.env.VITE_API_URL}/volunteers/register`;
 
 
 const VolForm = () => {
