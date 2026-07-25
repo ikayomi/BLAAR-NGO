@@ -97,9 +97,12 @@ function Navbar() {
             </NavLink>
           ))}
 
-          <button className="bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold px-5 py-2.5 rounded-full w-fit">
+          <Link
+            to="/donate"
+            className="inline-block bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold px-5 py-2.5 rounded-full w-fit transition-colors"
+          >
             Donate
-          </button>
+          </Link>
         </div>
       </div>
     </>
